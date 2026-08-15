@@ -1,0 +1,12 @@
+{
+  "name": "obsidian-cfr-mermaid-size",
+  "version": "0.4.0",
+  "description": "Resize and align Mermaid diagrams in Obsidian, with the size stored inside the diagram block itself.",
+  "main": "main.js",
+  "scripts": {
+    "test": "node --test tests/cfr-mermaid-size.test.js"
+  },
+  "keywords": ["obsidian", "obsidian-plugin", "mermaid", "diagrams"],
+  "author": "Cleiton Ferrugem",
+  "license": "MIT"
+}
